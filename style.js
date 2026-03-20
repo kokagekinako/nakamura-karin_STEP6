@@ -32,11 +32,13 @@ function checkForm() {
 const btn = document.querySelector("#colorBtn");
 const footer = document.querySelector("footer");
 
-const colors = ["blue" , "red" , "yellow" , "gray"];
+const colors = ["blue", "red", "yellow", "gray"];
 
 let index = 0;
 
-btn.addEventListener("click", function(){
-    footer.style.backgroundColor = colors[index];
-    index = (index + 1)% colors.length;
-});
+if (btn && footer) {
+    btn.addEventListener("click", function () {
+        footer.style.backgroundColor = colors[index];
+        index = (index + 1) % colors.length;
+    });
+}

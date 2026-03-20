@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <title>お問い合わせフォーム</title>
     <link rel="stylesheet" href="style.css">
-    <script src="style.js"></script>
+    <script src="style.js" defer></script>
 </head>
 
 <body>
@@ -75,12 +75,6 @@
         <p>下のボタンを押すとfooterの背景色が変わります。</p>
         <button id="colorBtn">押してみてね！</button>
     </footer>
-
-    <script>
-        function changecolor() {
-            document.querySelector("footer").style.backgroundColor = "lightblue";
-        }
-    </script>
 
 </body>
 
