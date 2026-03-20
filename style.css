@@ -44,9 +44,13 @@ aside li{
 
   
   table{
-    border: 4px solid black;
+    border: 3px solid black;
     width: 800px;
     margin: 0 auto;
+  }
+
+  td,th{
+    border:3px soild black;
   }
 
  
